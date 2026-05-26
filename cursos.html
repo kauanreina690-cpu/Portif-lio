@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Meus Cursos</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:linear-gradient(135deg,#0f172a,#1e293b);
+      color:white;
+      padding:50px;
+    }
+
+    h1{
+      text-align:center;
+      font-size:50px;
+      color:#38bdf8;
+      margin-bottom:20px;
+    }
+
+    .descricao{
+      text-align:center;
+      font-size:18px;
+      color:#cbd5e1;
+      margin-bottom:50px;
+    }
+
+    .cursos{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:30px;
+    }
+
+    .curso{
+      background:#1e293b;
+      padding:35px;
+      border-radius:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.4);
+      transition:0.4s;
+    }
+
+    .curso:hover{
+      transform:translateY(-10px);
+    }
+
+    .curso h2{
+      color:#38bdf8;
+      margin-bottom:15px;
+      font-size:28px;
+    }
+
+    .curso p{
+      color:#cbd5e1;
+      font-size:16px;
+      line-height:1.7;
+    }
+
+    .status{
+      display:inline-block;
+      margin-top:20px;
+      padding:10px 18px;
+      background:#38bdf8;
+      color:#000;
+      border-radius:30px;
+      font-weight:bold;
+      font-size:14px;
+    }
+
+    .voltar{
+      position:fixed;
+      top:20px;
+      left:20px;
+      background:#38bdf8;
+      color:#000;
+      padding:12px 22px;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.4s;
+    }
+
+    .voltar:hover{
+      background:#0ea5e9;
+      transform:scale(1.05);
+    }
+
+    footer{
+      margin-top:60px;
+      text-align:center;
+      color:#94a3b8;
+      font-size:15px;
+    }
+
+    @media(max-width:768px){
+
+      body{
+        padding:25px;
+      }
+
+      h1{
+        font-size:38px;
+      }
+
+      .descricao{
+        font-size:16px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <a href="index.html" class="voltar">
+    Voltar
+  </a>
+
+  <h1>Meus Cursos</h1>
+
+  <p class="descricao">
+    Cursos e conhecimentos que fazem parte da minha trajetória
+    acadêmica e profissional na área da tecnologia.
+  </p>
+
+  <div class="cursos">
+
+    <div class="curso">
+
+      <h2>Gestão da Tecnologia da Informação</h2>
+
+      <p>
+        Curso superior realizado na FATEC Jaú,
+        focado em tecnologia, gestão, inovação,
+        banco de dados, programação e desenvolvimento profissional.
+      </p>
+
+      <span class="status">
+        Em andamento
+      </span>
+
+    </div>
+
+    <div class="curso">
+
+      <h2>HTML e CSS</h2>
+
+      <p>
+        Desenvolvimento de páginas web modernas,
+        responsivas e organizadas utilizando HTML5 e CSS3.
+      </p>
+
+      <span class="status">
+        Aprendizado contínuo
+      </span>
+
+    </div>
+
+    <div class="curso">
+
+      <h2>Lógica de Programação</h2>
+
+      <p>
+        Conhecimentos voltados para resolução de problemas,
+        algoritmos e estrutura lógica para desenvolvimento de sistemas.
+      </p>
+
+      <span class="status">
+        Em desenvolvimento
+      </span>
+
+    </div>
+
+    <div class="curso">
+
+      <h2>Pacote Office</h2>
+
+      <p>
+        Conhecimento em Word, Excel e PowerPoint,
+        utilizados em trabalhos acadêmicos e profissionais.
+      </p>
+
+      <span class="status">
+        Em desenvolvimento
+      </span>
+
+    </div>
+
+    <div class="curso">
+
+      <h2>Projeto Acadêmico</h2>
+
+      <p>
+        Desenvolvimento de projetos voltados para tecnologia,
+        estratégia empresarial e inovação digital.
+      </p>
+
+      <span class="status">
+        Em desenvolvimento
+      </span>
+
+    </div>
+
+    <div class="curso">
+
+      <h2>Desenvolvimento Web</h2>
+
+      <p>
+        Aprendizado sobre criação de sites,
+        organização visual, responsividade e experiência do usuário.
+      </p>
+
+      <span class="status">
+        Evoluindo diariamente
+      </span>
+
+    </div>
+
+    <div class="curso">
+
+      <h2>Programa Jovem Aprendiz / Mirim</h2>
+
+      <p>
+        Experiência desenvolvida através do programa mirim,
+        contribuindo para meu crescimento profissional,
+        responsabilidade, disciplina e preparação
+        para o mercado de trabalho.
+      </p>
+
+      <span class="status">
+        Concluído
+      </span>
+
+    </div>
+
+  </div>
+
+  <footer>
+
+    © 2026 - Cursos de Kauan Reina Bento
+
+  </footer>
+
+</body>
+</html>

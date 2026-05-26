@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Experiência Profissional</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:linear-gradient(135deg,#0f172a,#1e293b);
+      color:white;
+      line-height:1.8;
+    }
+
+    header{
+      height:60vh;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1600&auto=format&fit=crop')
+      center/cover;
+
+      padding:20px;
+    }
+
+    header h1{
+      font-size:60px;
+      color:#38bdf8;
+    }
+
+    .container{
+      width:90%;
+      max-width:1100px;
+      margin:auto;
+      padding:80px 0;
+    }
+
+    .card{
+      background:#1e293b;
+      padding:40px;
+      border-radius:20px;
+      margin-bottom:40px;
+      border-left:8px solid #38bdf8;
+      box-shadow:0 10px 25px rgba(0,0,0,0.4);
+      transition:0.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card h2{
+      color:#38bdf8;
+      font-size:32px;
+      margin-bottom:10px;
+    }
+
+    .empresa{
+      color:#f8fafc;
+      font-size:20px;
+      margin-bottom:20px;
+      font-weight:bold;
+    }
+
+    .card p{
+      color:#cbd5e1;
+      font-size:17px;
+      text-align:justify;
+    }
+
+    .habilidades{
+      margin-top:25px;
+    }
+
+    .habilidades span{
+      display:inline-block;
+      background:#38bdf8;
+      color:#000;
+      padding:10px 18px;
+      border-radius:30px;
+      margin:8px;
+      font-weight:bold;
+      font-size:14px;
+    }
+
+    /* FOTOS */
+
+    .foto{
+      width:100%;
+      margin-top:25px;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 20px rgba(0,0,0,0.5);
+    }
+
+    .foto img{
+      width:100%;
+      height:350px;
+      object-fit:cover;
+      transition:0.4s;
+    }
+
+    .foto img:hover{
+      transform:scale(1.05);
+    }
+
+    .voltar{
+      position:fixed;
+      top:20px;
+      left:20px;
+      background:#38bdf8;
+      color:#000;
+      padding:12px 22px;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.4s;
+    }
+
+    .voltar:hover{
+      background:#0ea5e9;
+      transform:scale(1.05);
+    }
+
+    footer{
+      background:#020617;
+      text-align:center;
+      padding:25px;
+      color:#94a3b8;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+
+      header h1{
+        font-size:40px;
+      }
+
+      .card h2{
+        font-size:26px;
+      }
+
+      .empresa{
+        font-size:18px;
+      }
+
+      .card p{
+        font-size:15px;
+      }
+
+      .foto img{
+        height:220px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <a href="index.html" class="voltar">
+    Voltar
+  </a>
+
+  <header>
+
+    <h1>Experiência Profissional</h1>
+
+  </header>
+
+  <div class="container">
+
+    <!-- PREFEITURA -->
+
+    <div class="card">
+
+      <h2>Prefeitura Municipal de Jaú</h2>
+
+      <div class="empresa">
+        Cadastro Imobiliário
+      </div>
+
+      <p>
+        Meu primeiro emprego foi na Prefeitura Municipal de Jaú,
+        atuando no setor de Cadastro Imobiliário,
+        trabalhando com regularização de IPTU,
+        organização de documentos e atendimento.
+        Essa experiência contribuiu para meu crescimento profissional,
+        responsabilidade e amadurecimento pessoal.
+      </p>
+
+      <div class="habilidades">
+
+        <span>Responsabilidade</span>
+        <span>Organização</span>
+        <span>Atendimento</span>
+        <span>Comprometimento</span>
+
+      </div>
+
+      <!-- FOTO 1 -->
+      <div class="foto">
+        <img src="imagens/prefeitura de jau .jpeg" alt="Prefeitura Municipal de Jaú">
+      </div>
+
+    </div>
+
+    <!-- CAEDU -->
+
+    <div class="card">
+
+      <h2>Caedu</h2>
+
+      <div class="empresa">
+        Atendimento ao Cliente
+      </div>
+
+      <p>
+        Atualmente trabalho na loja Caedu,
+        desenvolvendo habilidades relacionadas ao atendimento ao público,
+        vendas, comunicação e trabalho em equipe.
+        Essa experiência fortalece diariamente meu desenvolvimento
+        profissional e pessoal.
+      </p>
+
+      <div class="habilidades">
+
+        <span>Comunicação</span>
+        <span>Atendimento</span>
+        <span>Vendas</span>
+        <span>Trabalho em Equipe</span>
+
+      </div>
+
+      <!-- FOTO 2 -->
+      <div class="foto">
+        <img src="imagens/caedu.png" alt="Loja Caedu">
+      </div>
+
+    </div>
+
+    <!-- TECNOLOGIA -->
+
+    <div class="card">
+
+      <h2>Área da Tecnologia</h2>
+
+      <div class="empresa">
+        Desenvolvimento Acadêmico
+      </div>
+
+      <p>
+        Atualmente estou construindo minha trajetória
+        na área da tecnologia através da faculdade,
+        projetos acadêmicos e criação de sites utilizando HTML e CSS.
+        Meu objetivo é crescer profissionalmente
+        e conquistar oportunidades na área de TI.
+      </p>
+
+      <div class="habilidades">
+
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Lógica de Programação</span>
+        <span>Tecnologia</span>
+
+      </div>
+
+      <!-- FOTO 3 -->
+      <div class="foto">
+        <img src="imagens/facudade .jpeg" alt="Área da Tecnologia">
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>
+
+    © 2026 - Experiência Profissional | Kauan Reina Bento
+
+  </footer>
+
+</body>
+</html>

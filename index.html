@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Kauan Reina Bento</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+      scroll-behavior:smooth;
+    }
+
+    body{
+      background:linear-gradient(135deg,#0f172a,#1e293b);
+      color:white;
+      line-height:1.8;
+    }
+
+    header{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+      background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop') center/cover;
+    }
+
+    header .conteudo{
+      max-width:800px;
+    }
+
+    header h1{
+      font-size:55px;
+      margin-bottom:20px;
+      color:#38bdf8;
+    }
+
+    header p{
+      font-size:22px;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 35px;
+      background:#38bdf8;
+      color:#000;
+      text-decoration:none;
+      border-radius:50px;
+      font-weight:bold;
+      transition:0.4s;
+      margin:5px;
+    }
+
+    .btn:hover{
+      background:#0ea5e9;
+      transform:scale(1.05);
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    .titulo{
+      text-align:center;
+      font-size:40px;
+      margin-bottom:50px;
+      color:#38bdf8;
+    }
+
+    .foto-perfil{
+      display:flex;
+      justify-content:center;
+      margin-bottom:40px;
+    }
+
+    .foto-perfil img{
+      width:250px;
+      height:250px;
+      object-fit:cover;
+      border-radius:50%;
+      border:5px solid #38bdf8;
+      box-shadow:0 10px 30px rgba(0,0,0,0.5);
+      transition:0.4s;
+    }
+
+    .foto-perfil img:hover{
+      transform:scale(1.05);
+    }
+
+    .card{
+      background:#1e293b;
+      padding:40px;
+      border-radius:20px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.4);
+      margin-bottom:40px;
+      transition:0.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card p{
+      font-size:18px;
+      text-align:justify;
+    }
+
+    .timeline{
+      border-left:4px solid #38bdf8;
+      padding-left:30px;
+    }
+
+    .timeline .item{
+      margin-bottom:40px;
+    }
+
+    .timeline h3{
+      color:#38bdf8;
+      margin-bottom:10px;
+    }
+
+    footer{
+      background:#020617;
+      text-align:center;
+      padding:30px;
+      margin-top:50px;
+    }
+
+    footer p{
+      font-size:16px;
+      color:#cbd5e1;
+    }
+
+    .topo{
+      position:fixed;
+      bottom:30px;
+      right:30px;
+      background:#38bdf8;
+      color:#000;
+      width:55px;
+      height:55px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      border-radius:50%;
+      text-decoration:none;
+      font-size:25px;
+      font-weight:bold;
+      transition:0.4s;
+    }
+
+    .topo:hover{
+      transform:scale(1.1);
+      background:#0ea5e9;
+    }
+
+    @media(max-width:768px){
+
+      header h1{
+        font-size:38px;
+      }
+
+      header p{
+        font-size:18px;
+      }
+
+      .titulo{
+        font-size:30px;
+      }
+
+      .card p{
+        font-size:16px;
+      }
+
+      .foto-perfil img{
+        width:180px;
+        height:180px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header id="inicio">
+    <div class="conteudo">
+
+      <h1>Kauan Reina Bento</h1>
+
+      <p>Minha trajetória acadêmica, profissional e pessoal</p>
+
+      <a href="#historia" class="btn">Conhecer Minha História</a>
+      <a href="experiencia.html" class="btn">Experiência Profissional</a>
+      <a href="galeria.html" class="btn">Galeria</a>
+      <a href="projeto.html" class="btn">Projeto Acadêmico</a>
+      <a href="cursos.html" class="btn">Curso</a>
+      <a href="escolaridade.html" class="btn">Escolaridade</a>
+      <a href="objetivos.html" class="btn">Objetivos Profissionais</a>
+      <a href="contato.html" class="btn">Contato</a>
+
+    </div>
+  </header>
+
+  <section id="historia">
+
+    <h2 class="titulo">Minha História</h2>
+
+    <!-- FOTO -->
+    <div class="foto-perfil">
+      <img src="imagens/foto.kauan.jpeg" alt= minha foto>
+    </div>
+
+    <div class="card">
+      <p>
+        Meu nome é Kauan Reina Bento, mas desde criança recebi o apelido de
+        Kaká, dado por um grande amigo que infelizmente faleceu.
+        Nós tínhamos apenas 10 anos, e esse apelido acabou se tornando parte da
+        minha identidade e da minha história.
+      </p>
+    </div>
+
+    <div class="card">
+      <p>
+        Cresci em uma família humilde, mas cheia de amor, respeito e união.
+        Durante meus primeiros anos escolares, do ensino fundamental até o 5º ano,
+        tive uma trajetória muito tranquila e marcante na
+        EMEF Professor Antonio Waldomiro de Oliveira,
+        onde encontrei professores que realmente se dedicavam de corpo e alma à educação.
+      </p>
+    </div>
+
+    <div class="card">
+      <p>
+        Porém, ao ingressar no 6º ano na E.E. Professor José Nicolau Pirágine,
+        minha vida mudou bastante. Passei a sofrer bullying e situações extremamente difíceis.
+        Um aluno chegou até mesmo a tentar tirar minha vida, alegando que eu recebia toda a atenção
+        dos professores e que “menos um no mundo não faria falta”.
+        Felizmente sobrevivi, e essa experiência me tornou mais forte e resiliente.
+      </p>
+    </div>
+
+    <div class="card">
+      <p>
+        Concluí o 3º ano do ensino médio na E.E. Prof. Antonio Terézio Mendes Peixoto,
+        período em que vivi grandes aprendizados e despertei para a realidade da vida.
+        Foi nessa fase que desenvolvi maturidade, fortaleci minha visão sobre o futuro
+        e compreendi a importância da dedicação, das escolhas e do crescimento pessoal.
+      </p>
+    </div>
+
+  </section>
+
+  <section>
+
+    <h2 class="titulo">Trajetória Profissional</h2>
+
+    <div class="timeline">
+
+      <div class="item">
+        <h3>Primeiro Emprego</h3>
+        <p>
+          No 1º ano do ensino médio comecei meu primeiro emprego na Prefeitura de Jaú,
+          atuando no setor de Cadastro Imobiliário, trabalhando com regularização de IPTU.
+          Essa oportunidade me ajudou a amadurecer profissionalmente e entender
+          a importância da responsabilidade e do esforço diário.
+        </p>
+      </div>
+
+      <div class="item">
+        <h3>Faculdade e Trabalho Atual</h3>
+        <p>
+          Atualmente curso GTI (Gestão da Tecnologia da Informação) na FATEC Jaú
+          e também trabalho na loja Caedu.
+        </p>
+      </div>
+
+      <div class="item">
+        <h3>Inspiração</h3>
+        <p>
+          Quem despertou em mim a vontade de ingressar nessa área e iniciar a faculdade
+          foi meu irmão, Alan Matheus Reina Bento.
+          Sempre fui apaixonado por livros e conhecimento,
+          mas nunca imaginei que um dia estaria cursando uma faculdade voltada para tecnologia.
+        </p>
+      </div>
+
+      <div class="item">
+        <h3>Objetivo</h3>
+        <p>
+          Hoje sigo construindo minha trajetória acadêmica e profissional,
+          buscando crescer através da educação, da tecnologia e das experiências
+          que a vida me proporcionou.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+    <p>
+      © 2026 - Portfólio de Kauan Reina Bento | Desenvolvido em HTML e CSS
+    </p>
+  </footer>
+
+  <a href="#inicio" class="topo">↑</a>
+
+</body>
+</html>

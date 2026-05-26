@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Objetivos Profissionais</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:linear-gradient(135deg,#0f172a,#1e293b);
+      color:white;
+      line-height:1.8;
+    }
+
+    header{
+      height:60vh;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+
+      padding:20px;
+
+      background:
+      linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop')
+      center/cover;
+    }
+
+    header h1{
+      font-size:60px;
+      color:#38bdf8;
+    }
+
+    .container{
+      width:90%;
+      max-width:1100px;
+      margin:auto;
+      padding:80px 0;
+    }
+
+    .card{
+      background:#1e293b;
+      padding:40px;
+      border-radius:20px;
+      margin-bottom:40px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.4);
+      transition:0.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card h2{
+      color:#38bdf8;
+      margin-bottom:20px;
+      font-size:32px;
+    }
+
+    .card p{
+      color:#cbd5e1;
+      font-size:17px;
+      text-align:justify;
+    }
+
+    .metas{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      margin-top:30px;
+    }
+
+    .meta{
+      background:#0f172a;
+      padding:30px;
+      border-radius:15px;
+      text-align:center;
+      transition:0.4s;
+    }
+
+    .meta:hover{
+      transform:scale(1.05);
+      background:#172554;
+    }
+
+    .meta h3{
+      color:#38bdf8;
+      margin-bottom:15px;
+      font-size:24px;
+    }
+
+    .meta p{
+      color:#cbd5e1;
+      font-size:15px;
+    }
+
+    .voltar{
+      position:fixed;
+      top:20px;
+      left:20px;
+      background:#38bdf8;
+      color:#000;
+      padding:12px 22px;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.4s;
+    }
+
+    .voltar:hover{
+      background:#0ea5e9;
+      transform:scale(1.05);
+    }
+
+    footer{
+      background:#020617;
+      text-align:center;
+      padding:25px;
+      color:#94a3b8;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+
+      header h1{
+        font-size:40px;
+      }
+
+      .card h2{
+        font-size:26px;
+      }
+
+      .card p{
+        font-size:15px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <a href="index.html" class="voltar">
+    Voltar
+  </a>
+
+  <header>
+
+    <h1>Objetivos Profissionais</h1>
+
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+
+      <h2>Meu Objetivo</h2>
+
+      <p>
+        Meu principal objetivo é crescer profissionalmente na área da tecnologia,
+        adquirindo conhecimentos em programação,
+        desenvolvimento web, sistemas e inovação.
+        Busco construir uma carreira sólida,
+        evoluindo através da educação,
+        experiências profissionais e dedicação diária.
+      </p>
+
+    </div>
+
+    <div class="card">
+
+      <h2>Metas Profissionais</h2>
+
+      <div class="metas">
+
+        <div class="meta">
+
+          <h3>Faculdade</h3>
+
+          <p>
+            Concluir minha graduação em Gestão da Tecnologia da Informação
+            na FATEC Jaú.
+          </p>
+
+        </div>
+
+        <div class="meta">
+
+          <h3>Programação</h3>
+
+          <p>
+            Aprender novas linguagens,
+            desenvolver projetos e crescer na área de tecnologia.
+          </p>
+
+        </div>
+
+        <div class="meta">
+
+          <h3>Mercado de Trabalho</h3>
+
+          <p>
+            Conquistar oportunidades profissionais
+            e atuar futuramente no setor de TI.
+          </p>
+
+        </div>
+
+        <div class="meta">
+
+          <h3>Desenvolvimento</h3>
+
+          <p>
+            Evoluir pessoalmente e profissionalmente,
+            buscando sempre novos conhecimentos.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <h2>Minha Motivação</h2>
+
+      <p>
+        A tecnologia transformou minha visão de futuro.
+        Hoje sigo determinado a crescer,
+        superar desafios e mostrar que,
+        através da dedicação e dos estudos,
+        é possível alcançar grandes objetivos.
+      </p>
+
+    </div>
+
+  </div>
+
+  <footer>
+
+    © 2026 - Objetivos Profissionais | Kauan Reina Bento
+
+  </footer>
+
+</body>
+</html>
